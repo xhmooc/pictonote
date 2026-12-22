@@ -67,7 +67,7 @@ async function main(): Promise<void> {
   if (r3.length < 10000) throw new Error("宽幅 PNG 过小");
 
   // 4) 动效逐帧管线：memo/sparse motion 页，__seek(0/2/末帧) 必须互不相同
-  const brand = { brand: "EchoQ", column: "实用信息流", issue: "第 1 期" };
+  const brand = { brand: "PictoNote", column: "实用信息流", issue: "第 1 期" };
   const motionHtml = renderCardDocument(page({ kind: "cover", index: 1 }), {
     style: "memo",
     palette: "default" as unknown as CardPalette,

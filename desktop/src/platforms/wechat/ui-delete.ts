@@ -135,7 +135,7 @@ export async function deletePublishedViaUi(input: UiDeleteInput): Promise<UiDele
     width: 1440,
     height: 960,
     show: Boolean(input.visible),
-    title: "EchoQ · 删除公众号文章",
+    title: "PictoNote · 删除公众号文章",
     webPreferences: {
       partition,
       contextIsolation: true,

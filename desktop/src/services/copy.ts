@@ -30,7 +30,7 @@ function offlineXhs(seed: string, parts: string[], product: boolean): [string, s
   points.forEach((point, index) => lines.push(`${index + 1}. ${point}`));
   lines.push("", "先把最小的那一步做掉，比整晚焦虑有用。");
   if (product) {
-    const name = getSetting("product_name", "应声面试 Pro");
+    const name = getSetting("product_name", "Nailit 稳了");
     const pitch = getSetting("product_pitch", "");
     lines.push("", `顺便说一句，我自己在用「${name}」，${pitch}`.trim());
   }
@@ -81,7 +81,7 @@ function offlineWechat(
     `回到「${seed}」，最重要的不是一次做对，而是先开始、再迭代。` +
     (angle || "如果你也在处理类似的问题，可以从今天最小的一步开始。");
   if (product) {
-    closing += ` 我自己在用「${getSetting("product_name", "应声面试 Pro")}」，${getSetting("product_pitch", "")}`.trim();
+    closing += ` 我自己在用「${getSetting("product_name", "Nailit 稳了")}」，${getSetting("product_pitch", "")}`.trim();
   }
   lines.push(closing);
   return [
@@ -100,7 +100,7 @@ function offlineDouyin(seed: string, parts: string[], product: boolean): [string
     "再把目标拆成今天能做完的动作",
     "做完记一句结果，下次直接用",
   ];
-  if (product) lines.push(`我自己在用「${getSetting("product_name", "应声面试 Pro")}」，省了不少时间。`);
+  if (product) lines.push(`我自己在用「${getSetting("product_name", "Nailit 稳了")}」，省了不少时间。`);
   lines.push("你卡在哪一步？");
   return [fitTitleToLimit(`${seed}，先别急着找方法`, seed, 55), lines.join("\n"), normalizeTopics([], seed, 4)];
 }

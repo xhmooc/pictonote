@@ -147,7 +147,7 @@ function draftId(draft: RenderDraft): number {
 
 function brandMeta(options: RenderOptions): BrandMeta {
   return {
-    brand: options.brand || getSetting("card_brand", "应声面试"),
+    brand: options.brand || getSetting("card_brand", "Nailit 稳了"),
     column: options.column || getSetting("card_column", "面试避坑"),
     issue: options.issue || getSetting("card_issue", "07"),
   };

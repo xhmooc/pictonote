@@ -12,7 +12,7 @@ export const DEFAULT_SETTINGS: Record<string, string> = {
   write_gap_sec: "45",
   comment_sync_hours: "12",
   focus_keywords: "面试,求职,秋招,简历,自我介绍,面试技巧,offer,应届生",
-  product_name: "应声面试 Pro",
+  product_name: "Nailit 稳了",
   product_pitch:
     "面试时贴在最上层，把问题实时转成文字并给出可直接说出口的回答；识别在本地跑。",
   card_style: "warm",

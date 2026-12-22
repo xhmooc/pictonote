@@ -1,4 +1,4 @@
-/* 应声运营 · UI Refresh 2026
+/* PictoNote · UI Refresh 2026
  *
  * 只做界面层增强：
  *   - 侧栏导航（折叠 / 面包屑）
@@ -2192,7 +2192,7 @@
   function initStudioTour() {
     const KEY = "echoq.studio.tour.v1";
     const steps = [
-      { icon: "i-users", kicker: "第 1 步 / 共 3 步", title: "先绑定你的发布账号", desc: "小红书、抖音、公众号逐个扫码授权，之后发布、定时与失败重试都由应声运营代劳。" },
+      { icon: "i-users", kicker: "第 1 步 / 共 3 步", title: "先绑定你的发布账号", desc: "小红书、抖音、公众号逐个扫码授权，之后发布、定时与失败重试都由 PictoNote 代劳。" },
       { icon: "i-pen", kicker: "第 2 步 / 共 3 步", title: "用 AI 起草第一版文案", desc: "写一句需求就能出标题、正文和话题；语气风格会影响起草结果，随时可换。" },
       { icon: "i-send", kicker: "第 3 步 / 共 3 步", title: "配图、检查、发布", desc: "生成配图并过一遍发布前检查，三个步骤走完就能一键发出。" },
     ];
@@ -2452,7 +2452,7 @@
         } else if (act === "help" || act === "shortcuts" || act === "about" || act === "update") {
           toast(
             act === "about"
-              ? versionToast("应声运营 EchoQ Ops ·")
+              ? versionToast("PictoNote ·")
               : "帮助中心正在准备中"
           );
         } else if (act === "find") {

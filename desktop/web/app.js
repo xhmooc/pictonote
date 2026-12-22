@@ -1,4 +1,4 @@
-/* 应声运营 · 小红书内容工作台（原生 JS，无构建链） */
+/* PictoNote · 小红书内容工作台（原生 JS，无构建链） */
 
 /* 原帖摘录里常常全是「#话题[话题]#」，直接铺出来又长又像机器吐的；
    这种情况只保留话题名，不然就截断成一行摘录。 */
@@ -1566,7 +1566,7 @@ function renderPreview() {
   const info = studioPlatformInfo();
   const spec = studioSpec();
   const author = currentAccount();
-  const authorName = author ? author.nickname || author.name : "应声面试";
+  const authorName = author ? author.nickname || author.name : "Nailit 稳了";
   $$(".preview-device").forEach((node) => {
     node.hidden = node.dataset.preview !== state.previewPlatform;
   });
@@ -10243,7 +10243,7 @@ async function doAction(action, element) {
        <label class="field"><span>正文 / 简介</span><textarea id="edit-published-desc" rows="6">${esc(
          desc
        )}</textarea></label>
-       <label class="field"><span>话题（逗号分隔，可留空）</span><input id="edit-published-topics" type="text" placeholder="应声,运营" /></label>`,
+       <label class="field"><span>话题（逗号分隔，可留空）</span><input id="edit-published-topics" type="text" placeholder="PictoNote,图文" /></label>`,
       `<button class="btn ghost" id="edit-published-cancel">取消</button>
        <button class="btn primary" id="edit-published-save">保存修改</button>`
     );

@@ -296,7 +296,7 @@ export async function testChannel(channelId: number): Promise<Record<string, unk
   const channel = serializeChannel(row);
   const target = String(channel.target || "");
   const kind = String(channel.channel || "webhook");
-  const title = "应声运营 · 测试通知";
+  const title = "PictoNote · 测试通知";
   const text = "收到这条说明通知渠道可用。";
   const started = Date.now();
   try {
@@ -324,7 +324,7 @@ export async function testChannel(channelId: number): Promise<Record<string, unk
           title,
           message: text,
           at: now(),
-          source: "EchoQ-Ops",
+          source: "PictoNote",
         }),
         signal: AbortSignal.timeout(8000),
       });

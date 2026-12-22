@@ -1,29 +1,29 @@
 [简体中文](README.md) · [English](README.en.md)
 
 <p align="center">
-  <img src="build/icon.png" width="88" height="88" alt="EchoQ Ops" />
+  <img src="build/icon.png" width="88" height="88" alt="PictoNote" />
 </p>
 
-<h1 align="center">EchoQ Ops</h1>
+<h1 align="center">PictoNote</h1>
 
-<p align="center"><b>Automated image-and-text operations</b>: it finds topics, writes, illustrates, schedules, and publishes.</p>
+<p align="center"><b>PictoNote · Xiaohongshu graphic-and-text operations workspace</b>: it finds topics, writes, illustrates, schedules, and publishes.</p>
 
 <p align="center">An all-in-one workbench for Xiaohongshu, WeChat Official Accounts, and Douyin: one local pipeline from topic research to metrics.</p>
 
 <p align="center">
-  <b>0.3.4</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">Interactive prototype</a> · <a href="https://github.com/xhmooc/echoq-ops/releases/tag/v0.3.4">Download 0.3.4</a>
+  <b>0.3.4</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">Interactive prototype</a> · <a href="https://github.com/xhmooc/pictonote/releases/tag/v0.3.4">Download 0.3.4</a>
 </p>
 
 > A local, Windows-based content operations workbench. Set up your accounts and cadence, and it runs the daily loop for you: find topics → write → illustrate → schedule → publish → collect metrics. Step in anytime to swap a topic, edit a draft, or replace an image. Accounts, drafts, images, and publish records stay on your machine; the app listens only on `127.0.0.1:8711`.
 
-![EchoQ Ops overview](docs/media/hero.gif)
+![PictoNote overview](docs/media/hero.gif)
 
 ## Download and install
 
-Get the installer or portable build from the [v0.3.4 release](https://github.com/xhmooc/echoq-ops/releases/tag/v0.3.4). Windows 10 / 11 (x64):
+Get the installer or portable build from the [v0.3.4 release](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4). Windows 10 / 11 (x64):
 
-- Installer: [EchoQ-Ops-Next-Setup-0.3.4.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-setup.exe)
-- Portable: [EchoQ-Ops-Next-Portable-0.3.4.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-portable.exe)
+- Installer: [PictoNote-0.3.4-setup.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-setup.exe)
+- Portable: [PictoNote-0.3.4-portable.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-portable.exe)
 - Checksums: `SHA256SUMS-0.3.4.txt` on the same release page
 
 This version does **not** include auto-update. To upgrade, download the new build and install over the old one (or replace the portable files).
@@ -136,7 +136,7 @@ Sign in by QR code or import cookies; credentials are encrypted locally (a `secr
 
 ## Quick start
 
-1. **Download and install**: get the installer or portable build from [Releases](https://github.com/xhmooc/echoq-ops/releases/tag/v0.3.4). Windows 10 / 11 (x64)
+1. **Download and install**: get the installer or portable build from [Releases](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4). Windows 10 / 11 (x64)
 2. **Connect accounts**: sign in by QR or import cookies; credentials are encrypted on your machine
 3. **Turn on automation**: pick platforms, frequency, and publish times; let it run
 
@@ -218,9 +218,9 @@ EchoQ-Ops/
 
 ## Troubleshooting
 
-First check the installer version and system architecture (Windows x64). If that does not help, [open an issue](https://github.com/xhmooc/echoq-ops/issues/new) with the version, Windows version, and the exact error text — mask any account details in screenshots.
+First check the installer version and system architecture (Windows x64). If that does not help, [open an issue](https://github.com/xhmooc/pictonote/issues/new) with the version, Windows version, and the exact error text — mask any account details in screenshots.
 
-Feedback group: EchoQ Ops Group 1, **1136843749**.
+Feedback group: PictoNote Group 1, **1136843749**.
 
 ## License
 

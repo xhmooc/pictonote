@@ -2,8 +2,8 @@
   "name": "echoq-ops-desktop-next",
   "version": "0.3.4",
   "private": true,
-  "description": "应声运营桌面版（Node/TypeScript 主进程）",
-  "author": "应声",
+  "description": "PictoNote 桌面版（Node/TypeScript 主进程）",
+  "author": "EchoQ",
   "main": "dist/main/main.js",
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -27,7 +27,7 @@
   },
   "build": {
     "appId": "ai.echoq.ops.next",
-    "productName": "应声运营 Next",
+    "productName": "PictoNote",
     "directories": {
       "output": "../release/desktop"
     },
@@ -71,13 +71,13 @@
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "shortcutName": "应声运营 Next",
+      "shortcutName": "PictoNote",
       "deleteAppDataOnUninstall": false,
-      "artifactName": "EchoQ-Ops-Next-Setup-${version}.${ext}"
+      "artifactName": "PictoNote-${version}-setup.${ext}"
     },
     "portable": {
-      "artifactName": "EchoQ-Ops-Next-Portable-${version}.${ext}",
-      "unpackDirName": "EchoQ-Ops-Next"
+      "artifactName": "PictoNote-${version}-portable.${ext}",
+      "unpackDirName": "PictoNote"
     }
   }
 }

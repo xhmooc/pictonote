@@ -8,7 +8,7 @@
   var steps = [
     {
       center: true,
-      title: "欢迎使用应声运营",
+      title: "欢迎使用 PictoNote",
       text:
         "这是一条从「接入账号」到「定时自动发布」的完整流水线。跟着点一遍，2 分钟就能走完整个流程。",
     },

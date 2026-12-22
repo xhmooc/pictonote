@@ -80,7 +80,7 @@ function handleFatal(kind: string, error: unknown): void {
   void dialog
     .showMessageBox({
       type: "error",
-      title: "应声运营遇到异常",
+      title: "PictoNote 遇到异常",
       message: "程序捕获到未处理异常，已保留当前窗口。",
       detail:
         "正在执行的发布任务已被标记为「待确认」，请到发布记录里核对平台结果。\n" +

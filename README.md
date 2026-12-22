@@ -1,28 +1,28 @@
 [简体中文](README.md) · [English](README.en.md)
 
 <p align="center">
-  <img src="build/icon.png" width="88" height="88" alt="EchoQ Ops" />
+  <img src="build/icon.png" width="88" height="88" alt="PictoNote" />
 </p>
 
-<h1 align="center">应声运营 · EchoQ Ops</h1>
+<h1 align="center">PictoNote</h1>
 
-<p align="center"><b>全自动图文运营</b>：自己找选题、自己写、自己配图、自己排期、自己发。</p>
+<p align="center"><b>PictoNote · 小红书图文运营工作台</b>：自己找选题、自己写、自己配图、自己排期、自己发。</p>
 
 <p align="center">小红书、公众号、抖音一体化运营工作台：从选题到数据回收，一条链路跑完。</p>
 
 <p align="center">
-  <b>0.3.4</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">在线体验原型</a> · <a href="https://github.com/xhmooc/echoq-ops/releases/tag/v0.3.4">下载 0.3.4</a>
+  <b>0.3.4</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">在线体验原型</a> · <a href="https://github.com/xhmooc/pictonote/releases/tag/v0.3.4">下载 0.3.4</a>
 </p>
 > 装在 Windows 上、跑在本机的图文运营工作台。配好账号和频率，它每天自动走完「选题 → 写稿 → 配图 → 排期 → 发布 → 数据回收」；也可以随时接手，换题、改稿、换图。账号、草稿、图片和发布记录都存在本机。
 
-![应声运营 · 全自动图文运营](docs/media/hero.gif)
+![PictoNote · 全自动图文运营](docs/media/hero.gif)
 
 ## 下载与安装
 
-从 [v0.3.4 Release](https://github.com/xhmooc/echoq-ops/releases/tag/v0.3.4) 下载安装版或免安装版，支持 Windows 10 / 11（x64）：
+从 [v0.3.4 Release](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4) 下载安装版或免安装版，支持 Windows 10 / 11（x64）：
 
-- 安装版：[EchoQ-Ops-Next-Setup-0.3.4.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-setup.exe)
-- 免安装版：[EchoQ-Ops-Next-Portable-0.3.4.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-portable.exe)
+- 安装版：[PictoNote-0.3.4-setup.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-setup.exe)
+- 免安装版：[PictoNote-0.3.4-portable.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-portable.exe)
 - 校验值：同页 `SHA256SUMS-0.3.4.txt`
 
 当前版本**不含自动更新**，升级请手动下载新版安装包覆盖安装（免安装版直接替换文件）。
@@ -135,7 +135,7 @@
 
 ## 快速开始
 
-1. **下载安装**：从 [Releases](https://github.com/xhmooc/echoq-ops/releases/tag/v0.3.4) 下载安装版或免安装版，支持 Windows 10 / 11（x64）
+1. **下载安装**：从 [Releases](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4) 下载安装版或免安装版，支持 Windows 10 / 11（x64）
 2. **接入账号**：扫码登录或导入 Cookie，账号凭据加密保存在本机
 3. **打开全自动**：选平台、设频率与发布时间，其余交给它跑
 
@@ -217,9 +217,9 @@ EchoQ-Ops/
 
 ## 遇到问题
 
-先确认安装包版本与系统位数（Windows x64）。仍然解决不了，带上版本号、Windows 版本和报错原文[提 Issue](https://github.com/xhmooc/echoq-ops/issues/new)，截图里如果有账号信息记得打码。
+先确认安装包版本与系统位数（Windows x64）。仍然解决不了，带上版本号、Windows 版本和报错原文[提 Issue](https://github.com/xhmooc/pictonote/issues/new)，截图里如果有账号信息记得打码。
 
-反馈群：应声运营 1 群 **1136843749**。
+反馈群：PictoNote 1 群 **1136843749**。
 
 ## 许可证
 

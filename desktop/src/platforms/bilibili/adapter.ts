@@ -177,7 +177,7 @@ export async function publish(
         {
           title,
           desc,
-          tag: topics.slice(0, 10).join(",") || "应声",
+          tag: topics.slice(0, 10).join(",") || "PictoNote",
           filename: uploaded.filename,
           cover: coverUrl,
           onlySelf,

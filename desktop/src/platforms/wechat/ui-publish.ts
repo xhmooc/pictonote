@@ -216,7 +216,7 @@ export async function publishViaEditor(input: UiPublishInput): Promise<UiPublish
     width: 1500,
     height: 1000,
     show: Boolean(input.visible),
-    title: input.notify ? "EchoQ · 公众号发表（群发通知）" : "EchoQ · 公众号发表",
+    title: input.notify ? "PictoNote · 公众号发表（群发通知）" : "PictoNote · 公众号发表",
     webPreferences: {
       partition,
       contextIsolation: true,

@@ -199,7 +199,7 @@ function writeAsset(ownerId: number, relative: string, data: Buffer): string {
 
 function brandMeta(): BrandMeta {
   return {
-    brand: getSetting("card_brand", "应声面试"),
+    brand: getSetting("card_brand", "Nailit 稳了"),
     column: getSetting("card_column", "面试避坑"),
     issue: getSetting("card_issue", "07"),
   };

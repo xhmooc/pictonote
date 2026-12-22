@@ -369,14 +369,14 @@ function tedOfficialElements(style, pageType) {
       // 与真实手绘封面一致：真实插画底图 + 纸色文字面板（间距/字号对齐 sketch 引擎）
       els.push(img(0, 0, 1080, 1440, `/designs/samples/${style.key}-cover-art.png`));
       els.push(box(84, 779, 912, 580, bg, 26));
-      els.push(text(138, 827, 804, 34, `ECHOQ · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 6 }));
+      els.push(text(138, 827, 804, 34, `PICTONOTE · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 6 }));
       els.push(box(138, 875, 804, 3, ink, 2, "shape", { opacity: 14 }));
       els.push(text(138, 903, 804, 240, "{标题}", 92, "800", ink, { lineHeight: 1.24 }));
       els.push(text(138, 1157, 804, 122, "{正文摘要}", 38, "400", ink, { lineHeight: 1.6, opacity: 74 }));
       els.push(text(138, 1289, 804, 24, `${style.name} / 手绘插画`, 18, "400", ink, { opacity: 60 }));
     } else {
       // 与真实「知识卡片 / 步骤清单」封面一致：顶部品牌行 + 大标题 + 摘要 + 目录 + 页脚
-      els.push(text(72, 84, 740, 44, `ECHOQ · ${String(style.en || "").toUpperCase()}`, 26, "700", accent, { letterSpacing: 5 }));
+      els.push(text(72, 84, 740, 44, `PICTONOTE · ${String(style.en || "").toUpperCase()}`, 26, "700", accent, { letterSpacing: 5 }));
       els.push(box(72, 158, 150, 10, accent, 5));
       els.push(text(72, 236, 936, 300, "{标题}", 96, "800", ink, { lineHeight: 1.2 }));
       els.push(text(72, 560, 900, 130, "{正文摘要}", 42, "400", "#5b6570", { lineHeight: 1.6 }));
@@ -414,7 +414,7 @@ function tedOfficialElements(style, pageType) {
       // 真实内容页：插画底图 + 纸色面板（品牌行 / 段落标题 / 三条编号要点 / 页脚）
       els.push(img(0, 0, 1080, 1440, `/designs/samples/${style.key}-content-art.png`));
       els.push(box(84, 559, 912, 800, bg, 26));
-      els.push(text(138, 607, 804, 32, `ECHOQ · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 6 }));
+      els.push(text(138, 607, 804, 32, `PICTONOTE · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 6 }));
       els.push(box(138, 655, 804, 3, ink, 2, "shape", { opacity: 14 }));
       els.push(text(138, 683, 804, 100, "{标题}", 52, "800", ink, { lineHeight: 1.3 }));
       ["一眼就知道这篇讲什么", "超过三个就拆页", "密的地方读者会跳过"].forEach((item, i) => {
@@ -424,7 +424,7 @@ function tedOfficialElements(style, pageType) {
       els.push(text(138, 1289, 804, 24, `${style.name} / 手绘插画`, 18, "400", ink, { opacity: 60 }));
     } else {
       // 与真实内容页一致：品牌行 + 标题 + 分隔线 + 编号要点 + 页脚
-      els.push(text(72, 84, 740, 40, `ECHOQ · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 5 }));
+      els.push(text(72, 84, 740, 40, `PICTONOTE · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 5 }));
       els.push(box(72, 152, 130, 10, accent, 5));
       els.push(text(72, 216, 936, 120, "{标题}", 66, "800", ink));
       els.push(divider(72, 360, 936));
@@ -438,7 +438,7 @@ function tedOfficialElements(style, pageType) {
   } else if (layout === "illust") {
     els.push(img(0, 0, 1080, 1440, `/designs/samples/${style.key}-ending-art.png`));
     els.push(box(84, 739, 912, 620, bg, 26));
-    els.push(text(138, 787, 804, 32, `ECHOQ · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 6 }));
+    els.push(text(138, 787, 804, 32, `PICTONOTE · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 6 }));
     els.push(box(138, 835, 804, 3, ink, 2, "shape", { opacity: 14 }));
     els.push(text(138, 864, 804, 280, "{结尾金句}", 64, "800", ink, { lineHeight: 1.4 }));
     els.push(text(138, 1160, 804, 120, "先存着，用得上时翻出来", 36, "400", ink, { lineHeight: 1.6, opacity: 74 }));
@@ -457,7 +457,7 @@ function tedOfficialElements(style, pageType) {
     // 与真实末页一致：浅色背景 + 品牌行 + 结尾金句 + 延伸提示 + 页脚
     els.push(box(0, 0, 1080, 1440, bg));
     els.push(deco(0, 0, 1080, 1440, style.deco, 45));
-    els.push(text(72, 84, 740, 40, `ECHOQ · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 5 }));
+    els.push(text(72, 84, 740, 40, `PICTONOTE · ${String(style.en || "").toUpperCase()}`, 24, "700", accent, { letterSpacing: 5 }));
     els.push(box(72, 152, 130, 10, accent, 5));
     els.push(text(72, 300, 900, 360, "{结尾金句}", 76, "800", ink, { lineHeight: 1.38 }));
     els.push(text(72, 740, 880, 120, "先存着，用得上时翻出来", 38, "400", "#5b6570", { lineHeight: 1.7 }));

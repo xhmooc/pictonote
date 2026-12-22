@@ -45,7 +45,7 @@ function loadDotEnv(): void {
 }
 loadDotEnv();
 
-export const APP_NAME = "应声运营";
+export const APP_NAME = "PictoNote";
 export const USER_DIR = process.env.OPS_USER_DIR
   ? path.resolve(process.env.OPS_USER_DIR)
   : path.join(userBase, "EchoQ-Ops");

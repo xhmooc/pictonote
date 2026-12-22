@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026-12-22 · 品牌更名为 PictoNote（desktop 0.3.5）
+
+- 产品由「应声运营」更名为「PictoNote」（小红书图文运营工作台）：窗口标题、托盘、通知、界面品牌、快捷方式、安装包与官网文案统一为 PictoNote；EchoQ 保留为出品方与账号体系。
+- 安装包命名改为 `PictoNote-<version>-setup.exe` / `PictoNote-<version>-portable.exe`；本版产物为 `PictoNote-0.3.5-setup.exe` / `PictoNote-0.3.5-portable.exe`。
+- 功能与 `0.3.4` 稳定版一致（小红书 / 公众号 / 抖音三平台，0.4.0 预览能力仍不对外）。
+- 本次版本 `0.3.5`；构建产物与校验值：
+
+| 产物 | 大小（字节） | SHA256 |
+| --- | --- | --- |
+| `PictoNote-0.3.5-setup.exe` | 120393971 | `b8a3836d893bcf4b985dcf97e5a93d23be6c08cb0530dc05ff57d8712cb74428` |
+| `PictoNote-0.3.5-portable.exe` | 120180538 | `8c966c0ff7f38156e0b0c87b1985d33a066bac710d1c3dbc43df84c8a6ca457b` |
+
+> 发布状态：已用 `electron-builder --win nsis portable --publish never` 构建；两个产物上传 OSS `echoq-downloads`（对象名 `pictonote-0.3.5-setup.exe` / `pictonote-0.3.5-portable.exe`）并同步到 GitHub Release `v0.3.5`；官网 ops.echoq.cn 与 `releases.json` 已更新，`/api/app/version` 对 `0.3.4` 返回 `update_available: true`。
+
 ## 2026-12-06 · 多平台分发与选题热榜兜底（desktop 0.3.4 重打包）
 
 - **一篇内容多平台分发**：创作台勾选多个平台时不再按平台拆计划，发布阶段按账号平台自动复制草稿并分别入队；内容库只展示原始内容，不重复显示分发副本。跨平台勾选公众号时默认存草稿箱，不群发。

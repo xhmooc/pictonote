@@ -11,7 +11,7 @@
 <p align="center">小红书、公众号、抖音一体化运营工作台：从选题到数据回收，一条链路跑完。</p>
 
 <p align="center">
-  <b>0.3.4</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">在线体验原型</a> · <a href="https://github.com/xhmooc/pictonote/releases/tag/v0.3.4">下载 0.3.4</a>
+  <b>0.3.5</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">在线体验原型</a> · <a href="https://github.com/xhmooc/pictonote/releases/tag/v0.3.5">下载 0.3.5</a>
 </p>
 > 装在 Windows 上、跑在本机的图文运营工作台。配好账号和频率，它每天自动走完「选题 → 写稿 → 配图 → 排期 → 发布 → 数据回收」；也可以随时接手，换题、改稿、换图。账号、草稿、图片和发布记录都存在本机。
 
@@ -19,11 +19,11 @@
 
 ## 下载与安装
 
-从 [v0.3.4 Release](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4) 下载安装版或免安装版，支持 Windows 10 / 11（x64）：
+从 [v0.3.5 Release](https://github.com/xhmooc/pictonote/releases/tag/v0.3.5) 下载安装版或免安装版，支持 Windows 10 / 11（x64）：
 
-- 安装版：[PictoNote-0.3.4-setup.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-setup.exe)
-- 免安装版：[PictoNote-0.3.4-portable.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-portable.exe)
-- 校验值：同页 `SHA256SUMS-0.3.4.txt`
+- 安装版：[PictoNote-0.3.5-setup.exe](https://dl.job.echoq.cn/pictonote-0.3.5-setup.exe)
+- 免安装版：[PictoNote-0.3.5-portable.exe](https://dl.job.echoq.cn/pictonote-0.3.5-portable.exe)
+- 校验值：同页 `SHA256SUMS-0.3.5.txt`
 
 当前版本**不含自动更新**，升级请手动下载新版安装包覆盖安装（免安装版直接替换文件）。
 
@@ -44,7 +44,7 @@
 - **公众号**：走后台编辑器「发表」→ 确认弹窗提交，默认关闭群发通知；需要扫码时窗口自动弹出等待确认。群发接口未接入，「发表」与「群发」是两件事。已发表文章可删除，删除前需扫码验证。
 - **抖音**：视频与图文均通过创作者中心发布，作品管理页回读标题、封面、发布时间、播放/点赞/评论/分享与可见性。发布依赖页面结构，平台改版时会明确提示「找不到上传入口/发布按钮」，不会假装成功。
 
-> 0.3.4 稳定版只开放以上三个平台。视频号、B站、微信贴图属于 0.4.0 预览能力，不在本版界面出现。
+> 0.3.x 稳定版只开放以上三个平台。视频号、B站、微信贴图属于 0.4.0 预览能力，不在本版界面出现。
 
 ## 全自动是怎么跑的
 
@@ -135,7 +135,7 @@
 
 ## 快速开始
 
-1. **下载安装**：从 [Releases](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4) 下载安装版或免安装版，支持 Windows 10 / 11（x64）
+1. **下载安装**：从 [Releases](https://github.com/xhmooc/pictonote/releases/tag/v0.3.5) 下载安装版或免安装版，支持 Windows 10 / 11（x64）
 2. **接入账号**：扫码登录或导入 Cookie，账号凭据加密保存在本机
 3. **打开全自动**：选平台、设频率与发布时间，其余交给它跑
 
@@ -211,7 +211,7 @@ EchoQ-Ops/
 
 - 本项目是内部运营工具，不绕过验证码；发布频率、账号风控与使用后果由使用者承担
 - 本机接口无 Token 鉴权，只校验 Host / Origin / Referer；只应监听 `127.0.0.1`，不要直接暴露到公网
-- 0.3.4 稳定版只有小红书、公众号、抖音三个平台对外；视频号 / B站 / 微信贴图在 0.4.0 预览分支验证，不在本版界面出现
+- 0.3.x 稳定版只有小红书、公众号、抖音三个平台对外；视频号 / B站 / 微信贴图在 0.4.0 预览分支验证，不在本版界面出现
 
 ## 遇到问题
 

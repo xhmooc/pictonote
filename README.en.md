@@ -11,7 +11,7 @@
 <p align="center">An all-in-one workbench for Xiaohongshu, WeChat Official Accounts, and Douyin: one local pipeline from topic research to metrics.</p>
 
 <p align="center">
-  <b>0.3.4</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">Interactive prototype</a> · <a href="https://github.com/xhmooc/pictonote/releases/tag/v0.3.4">Download 0.3.4</a>
+  <b>0.3.5</b> · Windows 10 / 11 (x64) · <a href="https://ops.echoq.cn/demo/">Interactive prototype</a> · <a href="https://github.com/xhmooc/pictonote/releases/tag/v0.3.5">Download 0.3.5</a>
 </p>
 
 > A local, Windows-based content operations workbench. Set up your accounts and cadence, and it runs the daily loop for you: find topics → write → illustrate → schedule → publish → collect metrics. Step in anytime to swap a topic, edit a draft, or replace an image. Accounts, drafts, images, and publish records stay on your machine; the app listens only on `127.0.0.1:8711`.
@@ -20,11 +20,11 @@
 
 ## Download and install
 
-Get the installer or portable build from the [v0.3.4 release](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4). Windows 10 / 11 (x64):
+Get the installer or portable build from the [v0.3.5 release](https://github.com/xhmooc/pictonote/releases/tag/v0.3.5). Windows 10 / 11 (x64):
 
-- Installer: [PictoNote-0.3.4-setup.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-setup.exe)
-- Portable: [PictoNote-0.3.4-portable.exe](https://dl.job.echoq.cn/echoq-ops-0.3.4-portable.exe)
-- Checksums: `SHA256SUMS-0.3.4.txt` on the same release page
+- Installer: [PictoNote-0.3.5-setup.exe](https://dl.job.echoq.cn/pictonote-0.3.5-setup.exe)
+- Portable: [PictoNote-0.3.5-portable.exe](https://dl.job.echoq.cn/pictonote-0.3.5-portable.exe)
+- Checksums: `SHA256SUMS-0.3.5.txt` on the same release page
 
 This version does **not** include auto-update. To upgrade, download the new build and install over the old one (or replace the portable files).
 
@@ -45,7 +45,7 @@ On a fresh machine the app creates its database and cookie encryption key automa
 - **WeChat Official Accounts**: publishes through the backend editor's "Publish" → confirmation dialog, with group notification off by default; when a QR scan is required, the verification window opens automatically. The mass-send API is not used — "publish" and "mass send" are different actions. Published articles can be deleted, with QR verification first.
 - **Douyin**: video and image-text are both published through the Creator Center, and the work manager provides title, cover, publish time, plays, likes, comments, shares, and visibility. Publishing depends on page structure; when the platform changes, the app reports "cannot find the upload entry / publish button" instead of pretending to succeed.
 
-> The 0.3.4 stable release exposes only these three platforms. WeChat Channels, Bilibili, and WeChat image messages are 0.4.0 preview capabilities and do not appear in this version's UI.
+> The 0.3.x stable release exposes only these three platforms. WeChat Channels, Bilibili, and WeChat image messages are 0.4.0 preview capabilities and do not appear in this version's UI.
 
 ## How the automation runs
 
@@ -136,7 +136,7 @@ Sign in by QR code or import cookies; credentials are encrypted locally (a `secr
 
 ## Quick start
 
-1. **Download and install**: get the installer or portable build from [Releases](https://github.com/xhmooc/pictonote/releases/tag/v0.3.4). Windows 10 / 11 (x64)
+1. **Download and install**: get the installer or portable build from [Releases](https://github.com/xhmooc/pictonote/releases/tag/v0.3.5). Windows 10 / 11 (x64)
 2. **Connect accounts**: sign in by QR or import cookies; credentials are encrypted on your machine
 3. **Turn on automation**: pick platforms, frequency, and publish times; let it run
 
@@ -212,7 +212,7 @@ EchoQ-Ops/
 
 - This is an internal operations tool and does not bypass CAPTCHAs; publishing frequency, account risk control, and the consequences of use are the user's responsibility
 - The local API has no token auth and validates only Host / Origin / Referer; listen on `127.0.0.1` only and never expose it to the public internet
-- The 0.3.4 stable release exposes only Xiaohongshu, WeChat Official Accounts, and Douyin; WeChat Channels, Bilibili, and WeChat image messages are verified on the 0.4.0 preview branch and are not shown in this version
+- The 0.3.x stable release exposes only Xiaohongshu, WeChat Official Accounts, and Douyin; WeChat Channels, Bilibili, and WeChat image messages are verified on the 0.4.0 preview branch and are not shown in this version
 - This version has no auto-update and does not include the cloud/server components
 - `vendor/xhs_utils/` comes from [cv-cat/Spider_XHS](https://github.com/cv-cat/Spider_XHS) under the MIT license
 

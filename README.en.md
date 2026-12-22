@@ -175,7 +175,7 @@ npm install
 npm run dist
 ```
 
-Output goes to `release\desktop\`: `EchoQ-Ops-Next-Setup-<version>.exe` (installer) and `EchoQ-Ops-Next-Portable-<version>.exe` (portable). Change the version only in `desktop/package.json`.
+Output goes to `release\desktop\`: `PictoNote-<version>-setup.exe` (installer) and `PictoNote-<version>-portable.exe` (portable). Change the version only in `desktop/package.json`.
 
 ## Project layout
 

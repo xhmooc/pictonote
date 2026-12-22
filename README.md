@@ -174,7 +174,7 @@ npm install
 npm run dist
 ```
 
-产物输出到 `release\desktop\`：`EchoQ-Ops-Next-Setup-<version>.exe`（安装版）与 `EchoQ-Ops-Next-Portable-<version>.exe`（免安装版）。版本号只改 `desktop/package.json`。
+产物输出到 `release\desktop\`：`PictoNote-<version>-setup.exe`（安装版）与 `PictoNote-<version>-portable.exe`（免安装版）。版本号只改 `desktop/package.json`。
 
 ## 项目结构
 
